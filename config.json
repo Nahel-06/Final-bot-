@@ -1,0 +1,93 @@
+{
+  "platforms": [
+    "leboncoin",
+    "vinted"
+  ],
+  "models": [
+    "iphone 12",
+    "iphone 12 pro",
+    "iphone 12 pro max",
+    "iphone 13",
+    "iphone 13 mini",
+    "iphone 13 pro",
+    "iphone 13 pro max",
+    "iphone 14",
+    "iphone 14 plus",
+    "iphone 14 pro",
+    "iphone 14 pro max",
+    "iphone 15",
+    "iphone 15 plus",
+    "iphone 15 pro",
+    "iphone 15 pro max",
+    "iphone 16",
+    "iphone 16 plus",
+    "iphone 16 pro",
+    "iphone 16 pro max",
+    "ipad",
+    "ipad pro",
+    "ipad air",
+    "ipad mini"
+  ],
+  "price_min": 45,
+  "price_max": 170,
+  "search_interval_seconds": 180,
+  "require_shipping": true,
+  "shipping_positive": [
+    "livraison",
+    "envoi possible",
+    "expedition",
+    "mondial relay",
+    "colissimo",
+    "chronopost",
+    "relais",
+    "achat protege",
+    "envoi",
+    "expédition",
+    "expédié"
+  ],
+  "shipping_negative": [
+    "remise en main propre",
+    "a recuperer",
+    "à récupérer",
+    "venir chercher",
+    "pas d'envoi",
+    "pas de livraison",
+    "uniquement sur place",
+    "main propre"
+  ],
+  "terms_any": [
+    [
+      "iphone",
+      "ipad"
+    ],
+    [
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "pro",
+      "pro max",
+      "plus",
+      "mini"
+    ]
+  ],
+  "terms_exclude": [],
+  "tag_prefix": "🔎",
+  "pages_per_source": {
+    "leboncoin": 10,
+    "vinted": 10
+  },
+  "leboncoin": {
+    "base_urls": [
+      "https://www.leboncoin.fr/recherche?category=16&text=iphone&price=45-170&shipping=1",
+      "https://www.leboncoin.fr/recherche?category=16&text=ipad&price=45-170&shipping=1"
+    ]
+  },
+  "vinted": {
+    "base_urls": [
+      "https://www.vinted.fr/catalog?search_text=iphone&price_from=45&price_to=170&order=newest_first",
+      "https://www.vinted.fr/catalog?search_text=ipad&price_from=45&price_to=170&order=newest_first"
+    ]
+  }
+}
