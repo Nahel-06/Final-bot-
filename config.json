@@ -31,7 +31,7 @@
   "price_min": 45,
   "price_max": 170,
   "search_interval_seconds": 180,
-  "require_shipping": true,
+  "require_shipping": false,
   "shipping_positive": [
     "livraison",
     "envoi possible",
